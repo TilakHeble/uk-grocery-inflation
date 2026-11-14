@@ -1,0 +1,16 @@
+series,in80,in95
+bread_cereals,0.736,0.845
+coffee_tea_cocoa,0.709,0.871
+dairy_eggs,0.718,0.805
+fish,0.774,0.927
+food,0.756,0.847
+food_bev,0.741,0.839
+food_bev_bu,0.723,0.848
+food_bu,0.732,0.852
+food_nec,0.694,0.803
+fruit,0.853,0.95
+meat,0.636,0.798
+oils_fats,0.65,0.802
+soft_drinks,0.673,0.835
+sugar_confectionery,0.636,0.82
+vegetables,0.809,0.911
