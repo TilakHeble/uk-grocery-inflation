@@ -21,7 +21,6 @@ with impulse responses, **conformal intervals** and a **scenario engine**. Every
 - 📊 **[Live dashboard](https://uk-grocery-inflation.streamlit.app/)**: forecasts by category, pass-through explorer and a "what if" scenario builder
 - 📄 **[Executive summary](docs/executive_summary.md)** · [Model development document](docs/model_development_document.md) · [Validation report](docs/validation_report.md)
 - 📓 **[notebooks/](notebooks/)**: four run notebooks: data and drivers, pass-through, forecasting backtest, forecast and scenarios
-- 🎓 **[learn/](learn/README.md)**: a 6-lesson course on driver-based forecasting, local projections, VARs and scenario analysis, plus interview questions, a cheat sheet and a glossary
 
 ## Headline results
 
@@ -136,7 +135,7 @@ make passthrough  # local projections + VAR
 make forecast     # live forecasts, conformal intervals, scenario presets
 make calibrate    # online interval coverage test
 make notebooks
-make test         # data, no-look-ahead, pass-through recovery, scenario linearity, outputs, dashboard, course
+make test         # data, no-look-ahead, pass-through recovery, scenario linearity, outputs, dashboard
 ```
 
 ## Repository structure
@@ -154,7 +153,6 @@ src/ukgrocery/
   calibrate.py    online interval coverage test
 notebooks/        01 data & drivers · 02 pass-through · 03 forecasting backtest · 04 forecast & scenarios
 docs/             executive summary · model development document · validation report · figures
-learn/            6 lessons + interview questions, cheat sheet, glossary
 app/              Streamlit dashboard
 tests/            pytest suite (run in CI)
 data/raw/         ONS MM23 & MM22, World Bank monthly prices, BoE FX, ONS earnings

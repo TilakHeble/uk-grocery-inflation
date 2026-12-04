@@ -26,7 +26,6 @@
 - **Scenarios:** a zero shock gives zero change; effects add linearly; a shock hits only the categories that use that driver.
 - **Outputs:** intervals ordered; forecasts complete; the ensemble beats "no change" everywhere; ADL wins the surge for total food.
 - **Dashboard:** runs, and responds to category and scenario inputs (Streamlit AppTest).
-- **Course:** every `learn/` code block executes.
 
 ## 3. Backtest (66 origins, h = 1–12)
 
