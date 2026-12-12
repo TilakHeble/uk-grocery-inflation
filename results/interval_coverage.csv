@@ -1,0 +1,7 @@
+window,period,in80,in95,width80
+expanding,2021-23 surge,0.44,0.648,6.116
+expanding,all,0.723,0.85,6.227
+expanding,other,0.786,0.895,6.252
+rolling 20,2021-23 surge,0.426,0.596,5.159
+rolling 20,all,0.673,0.806,6.021
+rolling 20,other,0.728,0.852,6.212
