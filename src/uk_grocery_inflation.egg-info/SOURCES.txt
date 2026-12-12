@@ -1,0 +1,11 @@
+pyproject.toml
+src/uk_grocery_inflation.egg-info/PKG-INFO
+src/uk_grocery_inflation.egg-info/SOURCES.txt
+src/uk_grocery_inflation.egg-info/dependency_links.txt
+src/uk_grocery_inflation.egg-info/requires.txt
+src/uk_grocery_inflation.egg-info/top_level.txt
+src/ukgrocery/__init__.py
+src/ukgrocery/config.py
+src/ukgrocery/contracts.py
+src/ukgrocery/ingest.py
+src/ukgrocery/panel.py
